@@ -1,0 +1,14 @@
+execute positioned ~ ~-1 ~ run function minesweeper:start/build/build_blocks
+summon minecraft:text_display ~-8 ~-1.5 ~3 {Tags:["BombCount3","MinesweeperUI","MinesweeperUILeft"],text:'{"text":"0","color":"dark_red"}',background:0,Rotation:[-90f,-90f],transformation:{scale:[5f,5f,5f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.1f,-0.8f,0.01f]}}
+summon minecraft:text_display ~-8 ~-1.5 ~-1 {Tags:["TimerM","MinesweeperUI","MinesweeperUIRight"],text:'{"text":"0","color":"dark_red"}',background:0,Rotation:[-90f,-90f],transformation:{scale:[5f,5f,5f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.1f,-0.8f,0.01f]}}
+summon minecraft:text_display ~-8.125 ~-1.5 ~-1.5 {Tags:["Colon","MinesweeperUI","MinesweeperUIRight"],text:'{"text":":","color":"dark_red"}',background:0,Rotation:[-90f,-90f],transformation:{scale:[5f,5f,5f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.1f,-0.8f,0.01f]}}
+summon minecraft:text_display ~-8 ~-1.5 ~2 {Tags:["BombCount2","MinesweeperUI","MinesweeperUILeft"],text:'{"text":"0","color":"dark_red"}',background:0,Rotation:[-90f,-90f],transformation:{scale:[5f,5f,5f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.1f,-0.8f,0.01f]}}
+summon minecraft:text_display ~-8 ~-1.5 ~1 {Tags:["BombCount1","MinesweeperUI","MinesweeperUILeft"],text:'{"text":"0","color":"dark_red"}',background:0,Rotation:[-90f,-90f],transformation:{scale:[5f,5f,5f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.1f,-0.8f,0.01f]}}
+summon minecraft:text_display ~-8 ~-1.5 ~-2 {Tags:["TimerS2","MinesweeperUI","MinesweeperUIRight"],text:'{"text":"0","color":"dark_red"}',background:0,Rotation:[-90f,-90f],transformation:{scale:[5f,5f,5f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.1f,-0.8f,0.01f]}}
+summon minecraft:text_display ~-8 ~-1.5 ~-3 {Tags:["TimerS1","MinesweeperUI","MinesweeperUIRight"],text:'{"text":"0","color":"dark_red"}',background:0,Rotation:[-90f,-90f],transformation:{scale:[5f,5f,5f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.1f,-0.8f,0.01f]}}
+
+execute as @e[distance=..15,type=text_display,tag=MinesweeperUI,tag=!Colon] at @s run function minesweeper:start/build/build_entities_executes
+execute as @e[distance=..15,tag=MinesweeperUI,type=item_display] at @s run function minesweeper:start/build/build_entities_executes2
+function minesweeper:start/build/build_boxes
+execute as @e[distance=..15,type=text_display,tag=MinesweeperUILeft,tag=!Colon] run function minesweeper:timer/timer2
+tellraw @s [{"text":"[Minesweeper.exe]","bold":true},{"text":" Loaded","bold":false}]

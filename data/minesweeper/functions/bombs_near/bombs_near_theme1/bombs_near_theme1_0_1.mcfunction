@@ -1,0 +1,4 @@
+execute if score @s BombNear matches 2 run data modify entity @s item.tag set value {SkullOwner:{Id:[I;-1813242920,-411545789,-1246027126,-1208226008],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQxMGRiNjIzNzM1YzE0NmM3YzQ4N2UzNjkyZDFjNWI1ZTIzYmY2OTFlZjA2NjVjMmU5NTQ5NDc5ZDgyOGYifX19"}]}}}
+execute if score @s BombNear matches 3 run data modify entity @s item.tag set value {SkullOwner:{Id:[I;-1107876709,87903648,-1906326788,493335335],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmU5MDc2NzJhNDcwOTM4NTI1MDU4YzBlYTMxOWQ4YmU1YmEyOGQ5NzJjNTJmMmJkNTVkYmY0MTgyYjgifX19"}]}}}
+tag @s add Hitted
+data modify entity @s transformation.scale set value [1.18f,1.18f,1.18f]

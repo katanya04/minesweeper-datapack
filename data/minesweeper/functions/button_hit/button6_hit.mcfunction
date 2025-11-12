@@ -1,0 +1,2 @@
+tellraw @p [{"text":"[Minesweeper.exe]","bold":true},{"text":" Are you sure you want to exit?\n","bold":false},{"text":"Yes\n","clickEvent":{"action":"run_command","value":"/function minesweeper:exit"}},{"text":"No","clickEvent":{"action":"run_command","value":"/tellraw @s [{\"text\":\"[Minesweeper.exe]\",\"bold\":true},{\"text\":\" Ok.\",\"bold\":false}]"}}]
+advancement revoke @s only minesweeper:button6_hit

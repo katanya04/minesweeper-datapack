@@ -1,0 +1,2 @@
+execute as @e[type=item_display,tag=Box,tag=Hit,tag=NotBomb] at @s if entity @e[type=item_display,tag=Box,tag=!Hit,tag=!Flag,distance=..1] run function minesweeper:solver/debug_solve_2
+execute if score Debug testt matches 1 run say cycle

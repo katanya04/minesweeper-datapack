@@ -1,0 +1,2 @@
+execute unless score prize1 testt matches 1.. run give @s player_head{display:{Name:'{"text":"Emoticon Cool","color":"gold","italic":false}'},SkullOwner:{Id:[I;-1125135295,-375961531,-1375175798,439177654],Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODY4ZjRjZWY5NDlmMzJlMzNlYzVhZTg0NWY5YzU2OTgzY2JlMTMzNzVhNGRlYzQ2ZTViYmZiN2RjYjYifX19"}]}}}
+scoreboard players add prize1 testt 1

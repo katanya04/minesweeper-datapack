@@ -1,0 +1,2 @@
+execute if score GameandSolving testt matches 1 run function minesweeper:head/head_theme2/head_theme2_0
+execute if score GameandSolving testt matches 0 run function minesweeper:head/head_theme2/head_theme2_1

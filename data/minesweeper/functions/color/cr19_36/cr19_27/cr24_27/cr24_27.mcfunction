@@ -1,0 +1,2 @@
+execute if score @s Range matches 24..25 run function minesweeper:color/cr19_36/cr19_27/cr24_27/cr24_25/cr24_25
+execute if score @s Range matches 26..27 run function minesweeper:color/cr19_36/cr19_27/cr24_27/cr26_27/cr26_27

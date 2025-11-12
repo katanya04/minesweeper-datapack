@@ -1,0 +1,3 @@
+execute store result score NumberEntities.2 Bombs run tag @e[type=item_display,tag=Box,tag=!Hit,distance=..1,tag=!Flag] add CouldBeBombCheck
+execute if score NumberEntities Bombs = NumberEntities.2 Bombs unless entity @e[type=item_display,tag=Box,tag=CouldBeBombPrev,distance=..5,tag=!CouldBeBombCheck] run scoreboard players set Repeated Bombs 1
+tag @e[type=item_display,tag=Box,tag=!Hit,distance=..1,tag=!Flag] remove CouldBeBombCheck

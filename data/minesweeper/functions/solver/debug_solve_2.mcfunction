@@ -1,0 +1,1 @@
+execute unless score DEBUG Bombs matches 1 run function minesweeper:solver/solver

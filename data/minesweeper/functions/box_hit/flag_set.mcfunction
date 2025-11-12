@@ -1,0 +1,3 @@
+execute unless entity @p[predicate=minesweeper:debug2] if score Game testt matches 1 at @s positioned ~ ~-0.3 ~ as @e[distance=..0.1,type=item_display,limit=1,sort=nearest,tag=Box,tag=!Hit,tag=!Hitted] at @s run function minesweeper:raycast/hit1
+execute if entity @p[predicate=minesweeper:debug2] if score Debug testt matches 1 at @s positioned ~ ~-0.3 ~ as @e[distance=..0.1,type=item_display,limit=1,sort=nearest,tag=Box] at @s run function minesweeper:miscellaneous/set_bomb
+data remove entity @s interaction

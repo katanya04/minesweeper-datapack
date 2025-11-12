@@ -1,0 +1,1 @@
+execute unless score .TempBomb Bombs matches 0 unless entity @e[distance=..1,type=item_display,tag=Box,tag=NotThis] run function minesweeper:solver/solver_last_boxes_3

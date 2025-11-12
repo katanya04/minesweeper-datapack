@@ -1,0 +1,2 @@
+execute if score @s Range matches 6..7 run function minesweeper:color/cr1_18/cr1_9/cr6_9/cr6_7/cr6_7
+execute if score @s Range matches 8..9 run function minesweeper:color/cr1_18/cr1_9/cr6_9/cr8_9/cr8_9
