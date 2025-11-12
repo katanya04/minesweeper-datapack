@@ -1,11 +1,6 @@
+execute as @e[tag=NotBomb,tag=Hit] at @s unless score @s BombNear matches 0 store result score @s UnknownBomb if entity @e[tag=Bomb,tag=!Flag,distance=..1]
+
 #Basic patterns
-
-#UnknownBomb: number of bombs near the box that have not been flagged yet.
-#BoxNear:     number of unhitted boxes near the bomb that have not been flagged yet.
-scoreboard players set DEBUG Bombs 0
-
-execute store success score check1 Timer if score @s UnknownBomb = @s BoxNear as @e[type=item_display,tag=Box,tag=!Hit,tag=!Flag,distance=..1,tag=!Selected] run function minesweeper:solver/flag
-execute store success score check2 Timer if score @s UnknownBomb matches ..0 as @e[type=item_display,tag=Box,tag=!Flag,tag=!Hit,distance=..1,tag=!Selected] run function minesweeper:solver/hit
-execute if score DEBUG Bombs matches 1 run tellraw @p {"text":"ERROR","color":"red"}
-
-scoreboard players operation check1 Timer += check2 Timer
+execute as @e[tag=Box,tag=Hit] at @s unless score @s BombNear matches 0 store result score @s BoxNear if entity @e[tag=Box,tag=!Hit,distance=..1,tag=!Flag]
+execute as @e[tag=Box,tag=Hit] at @s if score @s UnknownBomb = @s BoxNear run tag @e[tag=Box,tag=!Hit,distance=..1] add Flag
+execute as @e[tag=Box,tag=Hit] at @s if score @s UnknownBomb matches 0 run tag @e[tag=Box,tag=!Flag,distance=..1] add Hit

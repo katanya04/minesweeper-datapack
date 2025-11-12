@@ -1,14 +1,10 @@
-execute as @s[type=text_display,tag=BombCount1] store result score @s Timer run scoreboard players operation Bombs.1 Bombs %= .1 Bombs
-execute as @s[type=text_display,tag=BombCount2] store result score @s Timer run scoreboard players operation Bombs.2 Bombs /= .1 Bombs
-execute as @s[type=text_display,tag=BombCount3] store result score @s Timer run scoreboard players operation Bombs3 Bombs /= .2 Bombs
-
-execute if score @s Timer matches 0 run data modify entity @s text set value '{"text":"0","color":"dark_red"}'
-execute if score @s Timer matches 1 run data modify entity @s text set value '{"text":"1","color":"dark_red"}'
-execute if score @s Timer matches 2 run data modify entity @s text set value '{"text":"2","color":"dark_red"}'
-execute if score @s Timer matches 3 run data modify entity @s text set value '{"text":"3","color":"dark_red"}'
-execute if score @s Timer matches 4 run data modify entity @s text set value '{"text":"4","color":"dark_red"}'
-execute if score @s Timer matches 5 run data modify entity @s text set value '{"text":"5","color":"dark_red"}'
-execute if score @s Timer matches 6 run data modify entity @s text set value '{"text":"6","color":"dark_red"}'
-execute if score @s Timer matches 7 run data modify entity @s text set value '{"text":"7","color":"dark_red"}'
-execute if score @s Timer matches 8 run data modify entity @s text set value '{"text":"8","color":"dark_red"}'
-execute if score @s Timer matches 9 run data modify entity @s text set value '{"text":"9","color":"dark_red"}'
+execute if score @s Timer matches 0 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:vh,Color:14},{Pattern:vhr,Color:14},{Pattern:cs,Color:15},{Pattern:ts,Color:14},{Pattern:bs,Color:14},{Pattern:bo,Color:15}]}}}
+execute if score @s Timer matches 1 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:tl,Color:14},{Pattern:bo,Color:15},{Pattern:cs,Color:14}]}}}
+execute if score @s Timer matches 2 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:ts,Color:14},{Pattern:mr,Color:15},{Pattern:dls,Color:14},{Pattern:cbo,Color:15},{Pattern:bs,Color:14},{Pattern:bo,Color:15}]}}}
+execute if score @s Timer matches 3 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:ms,Color:14},{Pattern:ls,Color:15},{Pattern:rs,Color:14},{Pattern:ts,Color:14},{Pattern:bs,Color:14},{Pattern:bo,Color:15}]}}}
+execute if score @s Timer matches 4 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:ls,Color:14},{Pattern:hhb,Color:15},{Pattern:ms,Color:14},{Pattern:rs,Color:14},{Pattern:bo,Color:15}]}}}
+execute if score @s Timer matches 5 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:bs,Color:14},{Pattern:mr,Color:15},{Pattern:drs,Color:14},{Pattern:cbo,Color:15},{Pattern:ts,Color:14},{Pattern:bo,Color:15}]}}}
+execute if score @s Timer matches 6 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:rs,Color:14},{Pattern:hh,Color:15},{Pattern:ls,Color:14},{Pattern:bs,Color:14},{Pattern:ms,Color:14},{Pattern:bo,Color:15}]}}}
+execute if score @s Timer matches 7 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:ts,Color:14},{Pattern:dls,Color:14},{Pattern:bo,Color:15}]}}}
+execute if score @s Timer matches 8 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:cs,Color:15},{Pattern:ts,Color:14},{Pattern:bs,Color:14},{Pattern:ms,Color:14},{Pattern:bo,Color:15}]}}}
+execute if score @s Timer matches 9 run data modify entity @s Item set value {id:"minecraft:black_banner",Count:1b,tag:{BlockEntityTag:{Patterns:[{Pattern:ls,Color:14},{Pattern:hhb,Color:15},{Pattern:rs,Color:14},{Pattern:ts,Color:14},{Pattern:ms,Color:14},{Pattern:bo,Color:15}]}}}

@@ -1,0 +1,23 @@
+{
+    "parent": "minesweeper:root",
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:player_hurt_entity",
+        "conditions": {
+          "entity": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{Tags:[\"BoxHitBox\"]}"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "rewards": {
+      "function": "minesweeper:head/boxhitbox_hitted"
+    }
+  }
+  

@@ -1,0 +1,2 @@
+execute if entity @s[tag=!MovedUp] positioned ~ ~2 ~ run particle dust 0.780 0.780 0.780 3 ~ ~ ~ 0 0 0 1 0 normal
+execute if entity @s[tag=MovedUp] positioned ~-0.3 ~1.7 ~ run particle dust 0.780 0.780 0.780 3 ~ ~ ~ 0 0 0 1 0 normal

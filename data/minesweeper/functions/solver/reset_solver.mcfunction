@@ -1,15 +1,16 @@
-tag @s[tag=Bomb] remove Bomb
-tag @s[tag=NotBomb] remove NotBomb
-tag @s[tag=Flag] remove Flag
-tag @s[tag=Box,tag=!FirstHit] remove Hit
-tag @s[tag=Box] remove Hitted
-tag @s[tag=Checked] remove Checked
-tag @s[tag=TagsSet] remove TagsSet
-tag @s[tag=CouldBeBomb] remove CouldBeBomb
-tag @s[tag=CouldBeBombCenter] remove CouldBeBombCenter
-scoreboard players reset @s BombNear
-scoreboard players reset @s BoxNear
-scoreboard players reset @s UnknownBomb
+scoreboard players set FirstHit Timer 0
+tag @e[tag=Bomb] remove Bomb
+tag @e[tag=NotBomb] remove NotBomb
+tag @e[tag=Flag] remove Flag
+tag @e[tag=Box,tag=!FirstHit] remove Hit
+tag @e[tag=Box] remove Hitted
+tag @e[tag=Checked] remove Checked
+tag @e[tag=SpecialFlag] remove SpecialFlag
+tag @e[tag=TagsSet] remove TagsSet
+scoreboard players reset @e[tag=Box] BombNear
+scoreboard players reset @e[tag=Box] SpecialFlag
+scoreboard players reset @e[tag=Box] BoxNear
+scoreboard players reset @e[tag=Box] BombTemp
+scoreboard players reset @e[tag=Box] CouldBeBombNear
+scoreboard players reset @e[tag=Box] UnknownBomb
 tag @e[tag=Start] remove NotPossibleMap
-scoreboard players reset @s Count
-team leave @s

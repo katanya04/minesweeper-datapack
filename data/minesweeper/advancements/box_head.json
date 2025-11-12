@@ -1,0 +1,20 @@
+{
+    "parent": "minesweeper:root",
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+                "item": "minecraft:player_head",
+                "nbt": "{Minesweeper:1}"
+            }
+          ]
+        }
+      }
+    },
+    "rewards": {
+      "function": "minesweeper:miscellaneous/box_head"
+    }
+  }
+  

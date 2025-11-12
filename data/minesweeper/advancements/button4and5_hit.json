@@ -1,43 +1,40 @@
 {
-  "criteria": {
-    "Button4": {
-      "trigger": "minecraft:player_hurt_entity",
-      "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:interaction",
-              "nbt": "{Tags:[\"Button4_Hitbox\"]}"
+    "parent": "minesweeper:root",
+    "criteria": {
+      "Button4": {
+        "trigger": "minecraft:player_hurt_entity",
+        "conditions": {
+          "entity": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{Tags:[\"Button4_Hitbox\"]}"
+              }
             }
-          }
-        ]
+          ]
+        }
+      },
+      "Button5": {
+        "trigger": "minecraft:player_hurt_entity",
+        "conditions": {
+          "entity": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{Tags:[\"Button5_Hitbox\"]}"
+              }
+            }
+          ]
+        }
       }
     },
-    "Button5": {
-      "trigger": "minecraft:player_hurt_entity",
-      "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:interaction",
-              "nbt": "{Tags:[\"Button5_Hitbox\"]}"
-            }
-          }
-        ]
-      }
+    "requirements":[[
+      "Button4","Button5"
+    ]],
+    "rewards": {
+      "function": "minesweeper:button_hit/button4and5_hit"
     }
-  },
-  "requirements": [
-    [
-      "Button4",
-      "Button5"
-    ]
-  ],
-  "rewards": {
-    "function": "minesweeper:button_hit/button4and5_hit"
   }
-}
+  

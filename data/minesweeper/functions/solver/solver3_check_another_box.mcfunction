@@ -1,1 +1,0 @@
-execute if score Success Count matches 0 run function minesweeper:solver/solver3_check_another_box_2

@@ -1,3 +1,0 @@
-scoreboard players set Debug testt 1
-give @s leather_helmet{display:{Name:'{"text":"Debug helmet"}',Lore:['{"text":"Used to see what a box contains\\nNote: all players will be able to see it"}'],color:11731199},HideFlags:127,Minesweeper:1,Enchantments:[{}]} 1
-give @s stick{display:{Name:'{"text":"Bomb wand"}',Lore:['{"text":"Used to put or take a bomb"}']},HideFlags:127,Minesweeper:1,Enchantments:[{}]} 1

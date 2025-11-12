@@ -1,22 +1,23 @@
 {
-  "criteria": {
-    "requirement": {
-      "trigger": "minecraft:player_hurt_entity",
-      "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:interaction",
-              "nbt": "{Tags:[\"Button3_Hitbox\"]}"
+    "parent": "minesweeper:root",
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:player_hurt_entity",
+        "conditions": {
+          "entity": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "nbt": "{Tags:[\"Button3_Hitbox\"]}"
+              }
             }
-          }
-        ]
+          ]
+        }
       }
+    },
+    "rewards": {
+      "function": "minesweeper:button_hit/button3_hit"
     }
-  },
-  "rewards": {
-    "function": "minesweeper:button_hit/button3_hit"
   }
-}
+  

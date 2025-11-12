@@ -1,0 +1,1 @@
+clear @a minecraft:player_head{Minesweeper:1} 1
